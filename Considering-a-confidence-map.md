@@ -148,4 +148,4 @@ As shown in the output, the results are saved in the folder `Results_StickZeppel
 		- results.pickle...         [ OK ]
    [ 2.5 seconds ]
 ```  
-If the confidence map is used, two aditional files to the standar output are created `fit_NRMSE_adjusted.nii.gz` and `fit_RMSE_adjusted.nii.gz`. 
+If the confidence map is used, two additional files to the standard output are created `fit_NRMSE_adjusted.nii.gz` and `fit_RMSE_adjusted.nii.gz`. 
